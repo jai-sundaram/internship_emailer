@@ -1331,12 +1331,6 @@
     "title": "Software Engineering Intern (Summer 2",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-904--2551-Riva-Rd--BLDG-904/Software-Engineering-Intern--Summer-2027-_01870699"
   },
-  "0d34674872184529": {
-    "company": "Epic Games",
-    "first_seen": "2026-08-26",
-    "title": "Gameplay Programmer Intern",
-    "url": "https://epicgames.com/careers/jobs/6152263004?gh_jid=6152263004"
-  },
   "0d441669acc491bf": {
     "company": "ICD",
     "first_seen": "2026-11-06",
@@ -4103,12 +4097,6 @@
     "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027)",
     "url": "https://zapply.jobs/l/d/workday-statestreet-global-R-801504?s=gh-internships-2027"
   },
-  "2729e85071c1dc5f": {
-    "company": "Verkada",
-    "first_seen": "2026-08-26",
-    "title": "Frontend Software Engineering Intern 2027",
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007"
-  },
   "275705bcf5241ffa": {
     "company": "Waymo",
     "first_seen": "2026-12-18",
@@ -4931,6 +4919,12 @@
     "title": "Software Engineering Intern",
     "url": "https://zapply.jobs/l/d/workday-leidos-external-R-00197526?s=gh-internships-2027"
   },
+  "2fab9775db399771": {
+    "company": "Pegasystems",
+    "first_seen": "2026-12-25",
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/295"
+  },
   "2fb4d9ac662e7680": {
     "company": "BlackRock",
     "first_seen": "2026-09-15",
@@ -5440,6 +5434,12 @@
     "first_seen": "2026-11-18",
     "title": "Machine Learning Engineer Intern",
     "url": "https://go.vansh.nyc/1C7"
+  },
+  "3561801b5439fca1": {
+    "company": "Siemens",
+    "first_seen": "2026-12-25",
+    "title": "Software Development Intern, Lifecycle Collaboration Software",
+    "url": "https://go.vansh.nyc/29r"
   },
   "35640290407ad927": {
     "company": "Palantir",
@@ -5969,12 +5969,6 @@
     "title": "Systems Engineering - Intern",
     "url": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477409635?s=gh-internships-2027"
   },
-  "3a619345c7fd1646": {
-    "company": "Zipline",
-    "first_seen": "2026-08-26",
-    "title": "Embedded Software Engineer Intern (Sp",
-    "url": "https://www.zipline.com/open-roles?gh_jid=7974897003"
-  },
   "3a73dacf2794f153": {
     "company": "Texas Instruments",
     "first_seen": "2026-10-23",
@@ -6064,6 +6058,12 @@
     "first_seen": "2026-10-09",
     "title": "Software Engineering Intern – Winter 2027",
     "url": "https://zapply.jobs/l/d/ashby-replit-7c3c9d29-cec2-4367-8564-eadaed165aea?s=gh-internships-2027"
+  },
+  "3b5db541673f4c64": {
+    "company": "Lockheed Martin",
+    "first_seen": "2026-12-25",
+    "title": "Software Engineering Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478758564?utm_source=zapply"
   },
   "3b66afd884028995": {
     "company": "Westinghouse Electric Company",
@@ -6304,12 +6304,6 @@
     "first_seen": "2026-09-18",
     "title": "Software Engineer, Intern (Summer 2027)",
     "url": "https://zapply.jobs/l/d/ashby-persona-eb77c97c-fa9d-4bf0-9566-e5ba4453b7d3?s=gh-internships-2027"
-  },
-  "3e0f85c604080f1b": {
-    "company": "Verkada",
-    "first_seen": "2026-08-26",
-    "title": "Backend Software Engineering Intern 2027",
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007"
   },
   "3e28bb4f5416a5c0": {
     "company": "Cisco",
@@ -6796,6 +6790,12 @@
     "first_seen": "2026-09-04",
     "title": "Flight Software Engineering Intern",
     "url": "https://jobs.ashbyhq.com/reflect-orbital/d2ad1427-89aa-404d-8678-7b8e6dace5e2"
+  },
+  "42d4d2f60dfb999d": {
+    "company": "Siemens",
+    "first_seen": "2026-12-25",
+    "title": "Software Engineer Intern, Product Engineering Software",
+    "url": "https://go.vansh.nyc/29k"
   },
   "42daca79047a0f49": {
     "company": "General Dynamics Information Technology",
@@ -7402,12 +7402,6 @@
     "first_seen": "2026-10-26",
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/Gw"
-  },
-  "49778b1425c88e9b": {
-    "company": "Verkada",
-    "first_seen": "2026-08-26",
-    "title": "Mobile Software Engineering Intern 2027",
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/5219131007"
   },
   "49a13a57bb975526": {
     "company": "Klaviyo",
@@ -8081,6 +8075,12 @@
     "title": "Software Development Engineer Intern",
     "url": "https://go.vansh.nyc/1L4"
   },
+  "4fe767b660e4558b": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-25",
+    "title": "System Software Engineer – GPU and SOC (2027 RDSS Intern)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer---GPU-and-SOC--2027-RDSS-Intern-_JR2023628"
+  },
   "4ffae4f190fd7cba": {
     "company": "State Street",
     "first_seen": "2026-11-27",
@@ -8218,6 +8218,12 @@
     "first_seen": "2026-12-06",
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/1Tp"
+  },
+  "5176f80f864a424a": {
+    "company": "Siemens",
+    "first_seen": "2026-12-25",
+    "title": "Software Developer Intern, Lifecycle Collaboration Software",
+    "url": "https://go.vansh.nyc/29j"
   },
   "518236cf1d21034b": {
     "company": "Garmin",
@@ -9221,12 +9227,6 @@
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/3a"
   },
-  "5b6b3b49c3b998ca": {
-    "company": "GE Aerospace",
-    "first_seen": "2026-08-26",
-    "title": "Systems Engineering Intern - Mechanic",
-    "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Dayton/Systems-Engineering-Intern---Mechanical-Aerospace-Engineering--Electric-Power----US---Summer-2027_R5030140-1"
-  },
   "5b8cc3da574cfdc8": {
     "company": "APEX Analytix",
     "first_seen": "2026-12-14",
@@ -9436,12 +9436,6 @@
     "first_seen": "2026-10-25",
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/9c"
-  },
-  "5dc9e52714d1a5d8": {
-    "company": "Verkada",
-    "first_seen": "2026-08-26",
-    "title": "Security Software Engineering Intern 2027",
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007"
   },
   "5dd343a4defdce77": {
     "company": "Parsons",
@@ -10516,6 +10510,12 @@
     "first_seen": "2026-10-25",
     "title": "Software Engineer Intern, Crypto & Cross Domain Solutions",
     "url": "https://go.vansh.nyc/98"
+  },
+  "67dc79e84d2e9ef2": {
+    "company": "Airborne Maintenance and Engineering Services",
+    "first_seen": "2026-12-25",
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/29c"
   },
   "68141093507063a4": {
     "company": "Northrop Grumman",
@@ -12527,6 +12527,12 @@
     "title": "Manufacturing Software Engineer Intern",
     "url": "https://go.vansh.nyc/28p"
   },
+  "7a88f990c40bf612": {
+    "company": "Siemens",
+    "first_seen": "2026-12-25",
+    "title": "Infrastructure & Security Software Engineer Intern, Electronic Board Systems",
+    "url": "https://go.vansh.nyc/29m"
+  },
   "7a955e7d9d4317f4": {
     "company": "MSA Safety",
     "first_seen": "2026-10-26",
@@ -13108,6 +13114,12 @@
     "first_seen": "2026-11-05",
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/1h5"
+  },
+  "8025d756483c718d": {
+    "company": "Tesla",
+    "first_seen": "2026-12-25",
+    "title": "Internship, Drive Systems Engineering, Fault Response (Summer 2027)",
+    "url": "https://www.tesla.com/careers/search/job/292191?utm_source=zapply"
   },
   "802ffc4ebc0e6f15": {
     "company": "Micron Technology",
@@ -14153,6 +14165,12 @@
     "title": "Multi-Cloud CDN Scheduling Platform Engineer Intern, CDN Platform",
     "url": "https://go.vansh.nyc/14q"
   },
+  "8a96aec6be1fb95c": {
+    "company": "Pegasystems",
+    "first_seen": "2026-12-25",
+    "title": "Software Engineering Intern, Customer Service and GenAI",
+    "url": "https://go.vansh.nyc/292"
+  },
   "8ac7c270aa179e03": {
     "company": "Keysight Technologies",
     "first_seen": "2026-10-26",
@@ -14681,12 +14699,6 @@
     "title": "Software Developer Intern",
     "url": "https://go.vansh.nyc/5s"
   },
-  "9009650ed6b868f0": {
-    "company": "Zip",
-    "first_seen": "2026-08-26",
-    "title": "Software Engineer Intern (Summer 2027)",
-    "url": "https://jobs.ashbyhq.com/zip/249837b3-106f-4751-a4f2-03a2c5df5faf"
-  },
   "900e372dca2639fe": {
     "company": "Microsoft",
     "first_seen": "2026-10-25",
@@ -14728,6 +14740,12 @@
     "first_seen": "2026-11-01",
     "title": "Software Engineering Intern",
     "url": "https://go.vansh.nyc/15J"
+  },
+  "905fd3941c836f06": {
+    "company": "General Dynamics Information Technology",
+    "first_seen": "2026-12-25",
+    "title": "Cloud Developer Intern",
+    "url": "https://go.vansh.nyc/29a"
   },
   "9074f49784c2432b": {
     "company": "NinjaHoldings",
@@ -14800,6 +14818,12 @@
     "first_seen": "2026-10-26",
     "title": "Software Development Engineer Intern, Global E-Commerce Quality Platform & AI Test Automation",
     "url": "https://go.vansh.nyc/RQ"
+  },
+  "913b46757531905d": {
+    "company": "Siemens",
+    "first_seen": "2026-12-25",
+    "title": "AI Software Developer Intern, T&I",
+    "url": "https://go.vansh.nyc/29q"
   },
   "915aa6d8141bb58f": {
     "company": "Cloudflare",
@@ -15251,12 +15275,6 @@
     "title": "Execution & Topology Software Engineering Intern",
     "url": "https://go.vansh.nyc/1tF"
   },
-  "95437f96286db7ad": {
-    "company": "Verkada",
-    "first_seen": "2026-08-26",
-    "title": "Security Software Engineering Intern",
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007"
-  },
   "95619612f3b75f1f": {
     "company": "PayPal",
     "first_seen": "2026-11-05",
@@ -15658,6 +15676,12 @@
     "first_seen": "2026-10-19",
     "title": "Systems Engineer II (For SNC Summer 2026 Interns Only)",
     "url": "https://zapply.jobs/l/d/workday-snc-snc-external-career-site-R0031123?s=gh-internships-2027"
+  },
+  "9a1c31cef812e11a": {
+    "company": "Siemens",
+    "first_seen": "2026-12-25",
+    "title": "Software Development Intern, EDA",
+    "url": "https://go.vansh.nyc/29o"
   },
   "9a47427e3f33c016": {
     "company": "General Atomics",
@@ -16577,12 +16601,6 @@
     "title": "Software Engineering Intern",
     "url": "https://go.vansh.nyc/eT"
   },
-  "a3b9ba50cde95616": {
-    "company": "Microsoft",
-    "first_seen": "2026-08-26",
-    "title": "AI Software Engineering Intern",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393556979054"
-  },
   "a3bc5cca6e5c4182": {
     "company": "Amentum",
     "first_seen": "2026-12-02",
@@ -16912,12 +16930,6 @@
     "first_seen": "2026-12-04",
     "title": "IT Document Automation Developer Intern",
     "url": "https://go.vansh.nyc/1Rz"
-  },
-  "a772d96aef715b3b": {
-    "company": "Verkada",
-    "first_seen": "2026-08-26",
-    "title": "Embedded Software Engineering Intern 2027",
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007"
   },
   "a77f138db8b793aa": {
     "company": "Belvedere Trading",
@@ -17656,12 +17668,6 @@
     "first_seen": "2026-11-16",
     "title": "Intern - Software Engineering",
     "url": "https://zapply.jobs/l/d/workday-alliancedata-breadfinancial-us-R1013421?s=gh-internships-2027"
-  },
-  "aeaa19f9606df139": {
-    "company": "Verkada",
-    "first_seen": "2026-08-26",
-    "title": "Frontend Software Engineering Intern",
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007"
   },
   "aeae2783dd396725": {
     "company": "GITAI",
@@ -19835,6 +19841,12 @@
     "title": "Software Engineer Embedded Systems I (Intern) - United States",
     "url": "https://zapply.jobs/l/d/phenom-cisco-2024641?s=gh-internships-2027"
   },
+  "c433494c5bc985cc": {
+    "company": "Lockheed Martin",
+    "first_seen": "2026-12-25",
+    "title": "Software Engineering Intern",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478761923?utm_source=zapply"
+  },
   "c448f3ef59c480c0": {
     "company": "Hermeus",
     "first_seen": "2026-09-03",
@@ -19900,12 +19912,6 @@
     "first_seen": "2026-10-26",
     "title": "University - 2027 Summer Games Systems Engineer Intern - Lexington, MA",
     "url": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0252273?s=gh-internships-2027"
-  },
-  "c4fc0bf6f7cc1c2f": {
-    "company": "Nokia",
-    "first_seen": "2026-08-26",
-    "title": "Deepfield Software Engineer Co-op",
-    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/39908"
   },
   "c502f56ec4942d75": {
     "company": "TikTok",
@@ -20002,6 +20008,12 @@
     "first_seen": "2026-12-03",
     "title": "Software Engineer Intern, AI Inference Systems",
     "url": "https://go.vansh.nyc/1PF"
+  },
+  "c5a02ab0b7094568": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-25",
+    "title": "NVIDIA 2027 Internships: Systems Software Engineering",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492"
   },
   "c5b6bd4004f869a5": {
     "company": "TikTok",
@@ -23057,6 +23069,12 @@
     "title": "Agent Evaluation & Evolution Machine Learning Engineer Intern (AML-Ark-US) - 2027 Summer",
     "url": "https://zapply.jobs/l/d/bytedance-7671096345243535669?s=gh-internships-2027"
   },
+  "e2c683009fe16d94": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-25",
+    "title": "NVIDIA 2027 Internships: Software Engineering",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495"
+  },
   "e2de9fc8897808dc": {
     "company": "CACI",
     "first_seen": "2026-10-02",
@@ -23194,6 +23212,12 @@
     "first_seen": "2026-10-25",
     "title": "Developer Intern, Front-End Platform",
     "url": "https://go.vansh.nyc/eA"
+  },
+  "e41fcc085e3b6817": {
+    "company": "Siemens",
+    "first_seen": "2026-12-25",
+    "title": "Software Development Intern, Simulation and Test Solutions",
+    "url": "https://go.vansh.nyc/29l"
   },
   "e450d4f7822ca5c0": {
     "company": "Amazon.com Services LLC",
@@ -23549,6 +23573,12 @@
     "title": "Software Engineering Intern",
     "url": "https://zapply.jobs/l/d/amazon-b3bc4ee2-482c-4181-adeb-4cb1474737e2?s=gh-internships-2027"
   },
+  "e779883fde1235ef": {
+    "company": "Phlux Technologies",
+    "first_seen": "2026-12-25",
+    "title": "Software Engineer Co-op",
+    "url": "https://go.vansh.nyc/29d"
+  },
   "e78214a46a604379": {
     "company": "Cadence (University)",
     "first_seen": "2026-09-06",
@@ -23776,6 +23806,12 @@
     "first_seen": "2026-10-19",
     "title": "Software Engineering Intern",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002"
+  },
+  "ea4f276f80270742": {
+    "company": "Siemens",
+    "first_seen": "2026-12-25",
+    "title": "Software Development Intern, LCS",
+    "url": "https://go.vansh.nyc/29i"
   },
   "ea5908f9455b72a5": {
     "company": "Parsons",
@@ -24190,12 +24226,6 @@
     "first_seen": "2026-09-02",
     "title": "2027 Software Engineer Intern - Linth",
     "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Linthicum-Maryland_R10248910"
-  },
-  "ee7cf425e3965773": {
-    "company": "Fannie Mae",
-    "first_seen": "2026-08-26",
-    "title": "Campus – Treasury & Capital Markets Program Intern (Quantitative Research Track)",
-    "url": "https://fanniemae.wd1.myworkdayjobs.com/en-US/FannieMaeCareers/job/Washington-DC/Campus---Treasury---Capital-Markets-Program-Intern--Quantitative-Research-Track-_JR2872"
   },
   "ee9c34f4493d6997": {
     "company": "Operio",
@@ -25498,6 +25528,12 @@
     "first_seen": "2026-10-25",
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/4C"
+  },
+  "fab08d60c366eb80": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-25",
+    "title": "NVIDIA Spring 2027 Internships: Developer and Performance Technology",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499"
   },
   "fac4749a41fe7861": {
     "company": "D. E. Shaw",
